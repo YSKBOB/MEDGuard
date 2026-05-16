@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "rows": 1000,
+  "features": 189,
+  "target": "anatomic_region",
+  "classes": [
+    "gastrointestinal",
+    "urogenital",
+    "toraks_jineko",
+    "kontrol"
+  ],
+  "subtypes": [
+    "akciger_ca",
+    "karaciger_ca",
+    "kolon_ca",
+    "meme_ca",
+    "mesane_ca",
+    "mide_ca",
+    "other",
+    "over_ca",
+    "pankreas_ca",
+    "prostat_ca",
+    "renal_ca"
+  ],
+  "accuracy": 0.665,
+  "macro_f1": 0.6883,
+  "weighted_f1": 0.666,
+  "model": "Hybrid Stacking (LGB + XGB + ET → LR meta)",
+  "specialties": {
+    "oncology":    { "accuracy": 0.665, "macro_f1": 0.6883, "weighted_f1": 0.666,  "auc": null },
+    "oncology_11": { "accuracy": 0.497, "macro_f1": 0.3644, "weighted_f1": 0.4821, "auc": null },
+    "cardiology":  { "accuracy": 0.805, "macro_f1": 0.7574, "weighted_f1": 0.7982, "auc": 0.7936 },
+    "nephrology":  { "accuracy": 0.674, "macro_f1": 0.5957, "weighted_f1": 0.6487, "auc": 0.7056 },
+    "infection":   { "accuracy": 0.777, "macro_f1": 0.5944, "weighted_f1": 0.7343, "auc": 0.6891 }
+  }
+}
